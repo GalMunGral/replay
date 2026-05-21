@@ -14,6 +14,6 @@
     "@fortawesome/fontawesome-free": "^5.14.0",
     "lodash": "^4.17.20",
     "replay": "file:../../replay/v2",
-    "uuid": "^8.3.0"
+    "uuid": "^14.0.0"
   }
 }
